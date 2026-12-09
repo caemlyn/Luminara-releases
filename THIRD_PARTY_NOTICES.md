@@ -14,6 +14,13 @@ Version 1.1:
 | Instrument Serif | Copyright 2022 The Instrument Serif Project Authors | https://github.com/Instrument/instrument-serif |
 | JetBrains Mono | Copyright 2020 The JetBrains Mono Project Authors | https://github.com/JetBrains/JetBrainsMono |
 
+## Tailscale
+
+The Mac app includes libtailscale (Copyright (c) Tailscale Inc & AUTHORS, BSD-3-Clause) and the Go
+modules it is built from, in binary form, for pairing with Luminara Reader on iPhone. Each module's
+licence (BSD-3-Clause, BSD-2-Clause, MIT, Apache-2.0 or ISC) and its full text are in
+[third-party/tailscale.md](third-party/tailscale.md), and inside the app under Settings > About.
+
 ## Downloaded at your request, not included
 
 These are not part of the app. Luminara downloads or uses them only when you install or turn on
