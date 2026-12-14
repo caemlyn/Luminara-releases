@@ -53,7 +53,7 @@ notes.
 | macOS | 14 (Sonoma) or later |
 | Mac | Apple Silicon (M1 or later). Intel Macs are not supported. |
 | Memory | Larger models need more. Drama 3 (4-bit) needs 32 GB; Drama 3 needs 96 GB. |
-| Python | Python 3.10, 3.11 or 3.12, from [Homebrew](https://brew.sh): `brew install python@3.12` |
+| Python | Python 3.12, from [Homebrew](https://brew.sh): `brew install python@3.12` |
 | ffmpeg | From Homebrew: `brew install ffmpeg` |
 | Disk | Room for the voice models you install (several GB each for most) and your audiobooks |
 
